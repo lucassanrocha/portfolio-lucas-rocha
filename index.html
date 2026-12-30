@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lucas Rocha — Fotografia Editorial, Esportes &amp; Eventos</title>
+  <meta name="description" content="Portfólio fotográfico de Lucas Rocha. Fotografia autoral de esportes, eventos, celebrações, retratos e natureza." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Navegação Superior -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand" aria-label="Lucas Rocha Fotografia - Início">
+        <span class="brand-monogram">LR</span>
+        <span class="brand-text">
+          <span class="brand-name">Lucas Rocha</span>
+          <span class="brand-sub">Fotografia</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="mainNav" aria-label="Navegação principal">
+        <a href="#galeria" class="nav-link">Galeria</a>
+        <a href="#series" class="nav-link">Séries</a>
+        <a href="#sobre" class="nav-link">Sobre</a>
+        <a href="#contato" class="nav-link nav-cta">Contato</a>
+      </nav>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Cinematográfico -->
+  <section class="hero" id="inicio" aria-label="Destaques do portfólio">
+    <div class="hero-slides" id="heroSlides"></div>
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content">
+      <div class="hero-kicker">
+        <span class="kicker-line"></span>
+        <span>Portfólio Selecionado · 2025 — 2026</span>
+      </div>
+
+      <h1 class="hero-title">
+        Histórias reais,<br />
+        <em>luz autêntica.</em>
+      </h1>
+
+      <p class="hero-lead">
+        Curadoria autoral de fotografia newborn, família, ação esportiva, eventos
+        e natureza — capturando a emoção exata no instante em que ela acontece.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#galeria" class="btn btn-primary">Explorar Galeria</a>
+        <a href="#series" class="btn btn-ghost">Ver Coleções</a>
+      </div>
+    </div>
+
+    <div class="container hero-footer">
+      <div class="hero-caption" id="heroCaption">
+        <span class="hero-caption-cat" id="heroCaptionCat">Esporte &amp; Ação</span>
+        <span class="hero-caption-title" id="heroCaptionTitle">Superação Sob o Arame</span>
+        <span class="hero-caption-shoot" id="heroCaptionShoot">Bravus Race</span>
+      </div>
+
+      <div class="hero-controls" id="heroControls" role="tablist" aria-label="Slides em destaque"></div>
+    </div>
+  </section>
+
+  <!-- Faixa Editorial de Métricas -->
+  <!-- <section class="editorial-strip" aria-label="Resumo da curadoria">
+    <div class="container strip-grid">
+      <div class="strip-item">
+        <span class="strip-num" id="statTotal">56</span>
+        <span class="strip-label">Fotografias Selecionadas</span>
+      </div>
+      <div class="strip-item">
+        <span class="strip-num">05</span>
+        <span class="strip-label">Linhas Editoriais</span>
+      </div>
+      <div class="strip-item">
+        <span class="strip-num">09</span>
+        <span class="strip-label">Ensaios &amp; Coberturas</span>
+      </div>
+      <div class="strip-item">
+        <span class="strip-num">RAW→LR</span>
+        <span class="strip-label">Tratamento Autoral</span>
+      </div>
+    </div>
+  </section> -->
+
+  <!-- Galeria Curada -->
+  <main>
+    <section class="gallery-section" id="galeria">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Curadoria Completa</span>
+            <h2 class="section-title">Galeria <em>Selecionada</em></h2>
+          </div>
+          <p class="section-desc">
+            Clique em qualquer fotografia para visualizar em tela cheia com detalhes técnicos
+            e acesso ao arquivo em alta resolução.
+          </p>
+        </div>
+
+        <!-- Barra de Filtros e Visualização -->
+        <div class="filter-bar" id="filterBar">
+          <div class="filter-pills" id="filterPills" role="tablist" aria-label="Filtrar por categoria"></div>
+
+          <div class="view-controls">
+            <span class="showing-count" id="showingCount">38 fotos</span>
+            <div class="layout-toggle" role="group" aria-label="Modo de visualização">
+              <button class="layout-btn active" data-layout="masonry" title="Grade Editorial (proporções originais)" aria-label="Grade Editorial">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <rect x="1.5" y="1.5" width="5.5" height="8" rx="1" />
+                  <rect x="9" y="1.5" width="5.5" height="5" rx="1" />
+                  <rect x="1.5" y="11.5" width="5.5" height="3" rx="1" />
+                  <rect x="9" y="8.5" width="5.5" height="6" rx="1" />
+                </svg>
+              </button>
+              <button class="layout-btn" data-layout="grid" title="Grade Uniforme" aria-label="Grade Uniforme">
+                <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4">
+                  <rect x="1.5" y="1.5" width="5.5" height="5.5" rx="1" />
+                  <rect x="9" y="1.5" width="5.5" height="5.5" rx="1" />
+                  <rect x="1.5" y="9" width="5.5" height="5.5" rx="1" />
+                  <rect x="9" y="9" width="5.5" height="5.5" rx="1" />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grade da Galeria -->
+        <div class="gallery-grid layout-masonry" id="galleryGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- Séries / Coleções -->
+    <section class="series-section" id="series">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Coleções Temáticas</span>
+            <h2 class="section-title">Séries &amp; <em>Narrativas</em></h2>
+          </div>
+          <p class="section-desc">
+            Cada projeto exige ritmo, leitura de luz e sensibilidade próprios. Selecione uma série para filtrar a galeria.
+          </p>
+        </div>
+
+        <div class="series-grid" id="seriesGrid"></div>
+      </div>
+    </section>
+
+    <!-- Sobre o Fotógrafo -->
+    <section class="about-section" id="sobre">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <div class="about-frame">
+            <img src="assets/photos/thumb/esp-02.jpg" alt="Fotografia de Lucas Rocha - No Limite do Obstáculo" loading="lazy" />
+          </div>
+          <div class="about-floating-tag">
+            <span class="mono-label">ASSINATURA VISUAL</span>
+            <span class="tag-val">Cor quente, contraste cinematográfico &amp; espontaneidade</span>
+          </div>
+        </div>
+
+        <div class="about-copy">
+          <span class="section-eyebrow">Sobre o Fotógrafo</span>
+          <h2 class="section-title">Lucas <em>Rocha</em></h2>
+          <p class="about-text">
+            A fotografia é o ponto de encontro entre técnica precisa e presença genuína.
+            Seja na delicadeza de um ensaio newborn, na adrenalina de uma corrida de
+            obstáculos, na emoção espontânea de um congresso, no carinho de uma celebração
+            em família ou nas cores vibrantes da vida selvagem, o objetivo é sempre o mesmo:
+            transformar instantes passageiros em memórias com peso editorial.
+          </p>
+          <p class="about-text muted">
+            Cada imagem deste portfólio passa por curadoria criteriosa e edição autoral em
+            Lightroom e Capture One, preservando a naturalidade da pele, a profundidade das
+            sombras e a atmosfera real de cada ambiente.
+          </p>
+
+          <div class="pillars-grid">
+            <div class="pillar">
+              <span class="pillar-index">01</span>
+              <h3>Ação &amp; Movimento</h3>
+              <p>Antecipação de cena e foco preciso para congelar o ápice esportivo.</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-index">02</span>
+              <h3>Cobertura Documental</h3>
+              <p>Olhar discreto para abraços, expressões e detalhes que contam a história.</p>
+            </div>
+            <div class="pillar">
+              <span class="pillar-index">03</span>
+              <h3>Cor &amp; Pós-Produção</h3>
+              <p>Color grading consistente com estética cinematográfica e entrega em alta definição.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section class="contact-section" id="contato">
+      <div class="container contact-card">
+        <div class="contact-info">
+          <span class="section-eyebrow">Disponível para Projetos</span>
+          <h2 class="section-title">Vamos registrar o seu <em>próximo momento?</em></h2>
+          <p class="contact-lead">
+            Coberturas de eventos, competições esportivas, congressos, celebrações intimistas
+            e ensaios personalizados.
+          </p>
+
+          <div class="contact-links">
+            <a href="mailto:contato@lucasrocha.foto" class="contact-chip">
+              <span class="chip-label">E-mail</span>
+              <span class="chip-value">lucassanrocha@gmail.com</span>
+            </a>
+            <a href="#contato" class="contact-chip" id="instagramLink">
+              <span class="chip-label">Instagram</span>
+              <span class="chip-value">@lucasrochaphotos</span>
+            </a>
+            <a href="#contato" class="contact-chip" id="whatsappLink">
+              <span class="chip-label">WhatsApp</span>
+              <span class="chip-value">Personalize seu número em app.js</span>
+            </a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <div class="form-row">
+            <label for="fName">Seu nome</label>
+            <input type="text" id="fName" name="name" placeholder="Como posso te chamar?" required />
+          </div>
+          <div class="form-row">
+            <label for="fType">Tipo de projeto</label>
+            <select id="fType" name="type">
+              <option value="Ensaio Newborn / Família">Ensaio Newborn / Família</option>
+              <option value="Evento / Congresso">Evento / Congresso</option>
+              <option value="Esporte & Ação">Esporte &amp; Ação</option>
+              <option value="Celebração / Ensaio">Celebração / Ensaio</option>
+              <option value="Outro projeto">Outro projeto</option>
+            </select>
+          </div>
+          <div class="form-row">
+            <label for="fMessage">Detalhes do evento ou ensaio</label>
+            <textarea id="fMessage" name="message" rows="3" placeholder="Data prevista, local e o que você imagina..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Preparar Mensagem de Orçamento</button>
+          <p class="form-feedback" id="formFeedback" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Rodapé -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-monogram small">LR</span>
+        <span>© <span id="currentYear">2026</span> Lucas Rocha Fotografia. Todos os direitos reservados.</span>
+      </div>
+      <a href="#inicio" class="back-top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Fullscreen -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Visualizador de fotografia">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+
+    <div class="lightbox-topbar">
+      <span class="lightbox-counter" id="lbCounter">01 / 38</span>
+      <div class="lightbox-top-actions">
+        <button class="lb-icon-btn" id="lbSlideshow" title="Reproduzir apresentação (Espaço)" aria-label="Iniciar ou pausar apresentação">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+            <path d="M4 3l9 5-9 5V3z" />
+          </svg>
+        </button>
+        <a class="lb-icon-btn" id="lbOriginal" href="#" target="_blank" rel="noopener" title="Abrir arquivo original em alta resolução" aria-label="Abrir original em alta resolução">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+            <path d="M8 2v8m0 0l-3-3m3 3l3-3M2.5 12.5h11" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+        <button class="lb-icon-btn" id="lbClose" title="Fechar (Esc)" aria-label="Fechar visualizador">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.6">
+            <path d="M4 4l10 10M14 4L4 14" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Foto anterior">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M15 5l-7 7 7 7" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+
+    <figure class="lightbox-stage">
+      <img id="lbImage" src="" alt="" />
+    </figure>
+
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Próxima foto">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path d="M9 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </button>
+
+    <div class="lightbox-footer">
+      <div class="lb-meta-main">
+        <span class="lb-cat" id="lbCat">Esporte &amp; Ação</span>
+        <h3 class="lb-title" id="lbTitle">Superação Sob o Arame</h3>
+        <span class="lb-shoot" id="lbShoot">Bravus Race · 2025</span>
+      </div>
+      <div class="lb-meta-tech">
+        <span class="lb-camera" id="lbCamera">Canon EOS Rebel T6i</span>
+        <span class="lb-exif" id="lbExif"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="data/photos-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

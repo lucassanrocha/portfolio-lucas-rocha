@@ -1,0 +1,8 @@
+# Fotos originais em alta resolução (~598 MB) — não necessárias para o site online
+selecionadas-alta-resolucao/
+
+# Arquivos de sistema e logs
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
